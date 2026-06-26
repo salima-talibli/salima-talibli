@@ -1,6 +1,7 @@
 # Hi, I'm Salima Talibli 👋
 
-🎓 M.Sc. Student in Physical Geography: Climate & Environmental Sciences at FAU Erlangen–Nürnberg
+🌍 M.Sc. Climate & Environmental Sciences @ FAU Erlangen–Nuremberg
+🗺️ GIS | Python | R | Sustainability | Environmental Data Analysis
 
 🌍 I am passionate about climate science, sustainability, GIS, and environmental data analysis. I enjoy using geospatial and statistical methods to understand environmental change and support sustainable decision-making.
 
@@ -40,6 +41,8 @@ Coming soon:
 
 - 🌲 Drought Stress Analysis of German Spruce Forests
 - 🗺️ GIS Spatial Analysis Projects
+
+  I enjoy transforming environmental data into meaningful insights through geospatial analysis, statistical modeling, and scientific visualization.
 - 🌧️ Hydrological Data Analysis
 - 🌳 Dendrochronology Research
 - 🌱 Soil Science Laboratory Analysis
